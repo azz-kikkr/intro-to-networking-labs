@@ -212,6 +212,10 @@ Start with [Troubleshooting](docs/troubleshooting.md). If the problem remains, [
 
 Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before changing learner commands, network behavior, or safety boundaries.
 
+## Author
+
+Written by [Yuvdeep Singh](https://yuvdeep.com/).
+
 ## Licenses
 
 Code is licensed under the [MIT License](LICENSE). Workshop text and diagrams are licensed under [CC BY 4.0](LICENSE-CONTENT).
